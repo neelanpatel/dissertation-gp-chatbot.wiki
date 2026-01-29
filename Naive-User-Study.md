@@ -1,1 +1,0 @@
-This is where the contents of the naive user study is kept 
