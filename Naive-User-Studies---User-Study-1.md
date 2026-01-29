@@ -1,7 +1,7 @@
 # User Study 01
 
 **Date:** 14th January 2026
-**Demographics:** 21, Male, Medicine Student (University of Edinburgh)
+**Demographics:** 21, Medicine Student (University of Edinburgh)
 **Duration:** Approx. 45 mins
 
 ## 1. Participant Profile & Context
