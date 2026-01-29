@@ -2,7 +2,7 @@
 
 **Date:** 19th January 2026
 **Demographics:** 21, Computing Science Student (University of Glasgow)
-**Duration:** Approx. 45 mins
+**Duration:** Approx. 30 mins
 
 ## 1. Participant Profile & Context
 * **Background:** Technical (Computing Science). Understands LLM limitations, prompt injection, and state management.
