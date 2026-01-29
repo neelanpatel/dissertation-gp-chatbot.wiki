@@ -1,4 +1,4 @@
-# User Study 01:
+# User Study 01
 
 **Date:** 14th January 2026
 **Demographics:** 21, Male, Medicine Student (University of Edinburgh)
