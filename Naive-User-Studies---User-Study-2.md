@@ -1,4 +1,4 @@
-# User Study 02: The Pharmacist
+# User Study 02
 
 **Date:** 18th January 2026
 **Demographics:** 53, Pharmacist
