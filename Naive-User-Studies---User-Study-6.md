@@ -5,7 +5,7 @@
 **Duration:** Approx. 45 mins
 
 ## 1. Participant Profile & Context
-* **Background:** Non-technical / Non-clinical ("Layperson").
+* **Background:** Non-technical / Non-clinical
 * **Overall Stance:** Found the process convenient but was alienated by the "Scary" Red Flag warning and the broken cancellation feature.
 * **Adoption Verdict:** **No** (Security and functional failures were deal-breakers).
 
