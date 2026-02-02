@@ -7,3 +7,4 @@
   * [[User Study 5|Naive User Studies - User Study 5]]
   * [[User Study 6|Naive User Studies - User Study 6]]
   * [[User Study 7|Naive User Studies - User Study 7]]
+  * [[study findings|Naive User Studies Findings]]
