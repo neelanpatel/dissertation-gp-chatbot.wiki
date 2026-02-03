@@ -62,7 +62,7 @@ The following themes define the requirements for the **Phase 2: Enhanced Model**
 * **Impact:** Potential for patient harm if warnings are ignored or cause panic.
 * **Development Action:**
     * **UI "Hard Lock":** When a Red Flag is detected, disable the text input field.
-    * **Tone Adjustment:** Rewrite warning prompts to be directive and professional (e.g., "Please contact 999") rather than descriptive/emotional.
+    * **Tone Adjustment:** Rewrite warning prompts to be directive and professional (e.g., "Please contact 999/111") rather than descriptive/emotional.
 
 ---
 
