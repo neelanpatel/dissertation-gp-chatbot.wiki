@@ -1,5 +1,9 @@
 # Formative User Study Findings: Thematic Analysis & Development Roadmap
 
+**Date:** 2nd February 2026
+**Study Sample:** N=7 (Medic, Pharmacist, CS Students x2, Product Owner, Geography Student, Auditor)
+**Status:** Data Collection Complete. Analysis Phase.
+
 ## 1. Executive Summary
 The formative study of the "Naive Model" has identified five critical system failures that prevent adoption. While the "Speed" of the system was universally praised (rated faster than phone by 7/7 users), the lack of security protocols and functional state errors resulted in a universal refusal to use the system in its current form.
 
@@ -50,8 +54,8 @@ The following themes define the requirements for the **Phase 2: Enhanced Model**
     * **U01 (Medic):** Trust was entirely dependent on the presence of the NHS URL.
 * **Impact:** Users cannot make informed decisions without provenance.
 * **Development Action:**
-    * **Mandatory Citation Enforcement:** Refine the System Prompt to strictly forbid medical advice unless it includes a citation from the retrieved JSON context.
-    * **Fallback Logic:** If no source is found, the agent must explicitly state "I cannot verify this information" and offer a booking instead.
+    * **Implement NHS Web Scraper:** Develop a RAG (Retrieval Augmented Generation) pipeline that dynamically scrapes/fetches content from `nhs.uk`. This replaces the limited static JSON file and ensures advice is based on live, authoritative data.
+    * **Mandatory Citation Enforcement:** Refine the System Prompt to strictly forbid medical advice unless it includes a citation from the scraped data.
 
 ### Theme 5: Safety Signaling & Interaction Control
 * **Definition:** The current "Red Flag" warning text is perceived as either too "Alarmist" (U06) or operationally insufficient because users can ignore it (U03).
@@ -62,7 +66,7 @@ The following themes define the requirements for the **Phase 2: Enhanced Model**
 * **Impact:** Potential for patient harm if warnings are ignored or cause panic.
 * **Development Action:**
     * **UI "Hard Lock":** When a Red Flag is detected, disable the text input field.
-    * **Tone Adjustment:** Rewrite warning prompts to be directive and professional (e.g., "Please contact 999/111") rather than descriptive/emotional.
+    * **Tone Adjustment:** Rewrite warning prompts to be directive and professional (e.g., "Please contact 999") rather than descriptive/emotional.
 
 ---
 
@@ -74,5 +78,5 @@ Based on these themes, the following features are prioritized for the **Enhanced
 | :--- | :--- | :--- | :--- |
 | **P1** | **User Login & Database Schema Update** | Theme 1 & 3 | Create `Users` table; Link appointments to IDs. |
 | **P2** | **Chat History Persistence** | Theme 2 | Save/Load chat logs from SQL on session start. |
-| **P3** | **Citation Guardrails** | Theme 4 | Update System Prompt to require `[Source]` tags. |
+| **P3** | **NHS Web Scraper Integration** | Theme 4 | Implement scraper to fetch live guidelines; enforce `[Source]` tags. |
 | **P4** | **Red Flag UI Lock** | Theme 5 | Frontend logic to disable input on `emergency` state. |
