@@ -1,9 +1,5 @@
 # Formative User Study Findings: Thematic Analysis & Development Roadmap
 
-**Date:** 2nd February 2026
-**Study Sample:** N=7 (Medic, Pharmacist, CS Students x2, Product Owner, Geography Student, Auditor)
-**Status:** Data Collection Complete. Analysis Phase.
-
 ## 1. Executive Summary
 The formative study of the "Naive Model" has identified five critical system failures that prevent adoption. While the "Speed" of the system was universally praised (rated faster than phone by 7/7 users), the lack of security protocols and functional state errors resulted in a universal refusal to use the system in its current form.
 
