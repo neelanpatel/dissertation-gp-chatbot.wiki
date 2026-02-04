@@ -8,3 +8,5 @@
   * [[User Study 6|Naive User Studies - User Study 6]]
   * [[User Study 7|Naive User Studies - User Study 7]]
   * [[Studies findings|Naive User Studies Findings]]
+  * [[Development Plan|Development Plan]]
+ 
