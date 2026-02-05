@@ -1,4 +1,4 @@
-## 1. Authentication & Authorization (Addressing Themes 1 & 3)
+## 1. Authentication & Authorisation (Addressing Themes 1 & 3)
 * **Problem:** The system is anonymous (creating exploitation risks) and fails to isolate user data (sidebar privacy breach).
 * **Technical Implementation:**
     * **Backend:** Implement a `Users` table in SQLite to store credentials (hashed) and demographic data (Name, D.O.B, Address).
