@@ -12,7 +12,7 @@
     * **API:** Update the `/chat` endpoint to:
         1. Save the incoming user message to the database.
         2. Save the generated assistant response to the database.
-    * **Initialization:** On application load, trigger a `fetchHistory` endpoint to populate the chat interface with the last 50 messages associated with the active `user_id`.
+    * **Initialisation:** On application load, trigger a `fetchHistory` endpoint to populate the chat interface with the last 50 messages associated with the active `user_id`.
 
 ## 3. Dynamic Knowledge Retrieval (RAG) (Addressing Theme 4)
 * **Problem:** Users mistrust "Black Box" advice. The current static JSON knowledge base is insufficient and lacks provenance.
