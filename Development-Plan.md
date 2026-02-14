@@ -6,7 +6,7 @@
     * **Frontend:** Develop a `Login.js` and `Register.js` component to gate access to the main chat interface.
 
 ## 2. State Management & Persistence (Addressing Theme 2)
-* **Problem:** Refreshing the page clears the client-side RAM, causing the agent to lose context ("Hallucination") and preventing cancellation of previous bookings.
+* **Problem:** Refreshing the page clears the client-side RAM, causing the agent to lose context ("State Amnesia") and preventing cancellation of previous bookings.
 * **Technical Implementation:**
     * **Backend:** Create a `Messages` table to persistently store the conversation history.
     * **API:** Update the `/chat` endpoint to:
