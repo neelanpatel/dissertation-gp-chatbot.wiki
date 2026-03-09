@@ -10,7 +10,7 @@
   * [[Development Plan|Development Plan]]
  
 * **Final User Studies**
-  * [[Pilot Study|Final User Studies - Pilot]]
+  * [[Pilot Studies|Final User Studies - Pilots]]
 
   * **Medical Users**
     * [[Medical User 1|Final User Studies - Medical User 1]]
