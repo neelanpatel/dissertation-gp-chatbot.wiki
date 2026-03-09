@@ -12,6 +12,8 @@
 * **Final User Studies**
   * [[Pilot Studies|Final User Studies - Pilots]]
 
+  * [[Final User Study Findings|Final User Studies - Final User Study Findings]
+
   * **Medical Users**
     * [[Medical User 1|Final User Studies - Medical User 1]]
     * [[Medical User 2|Final User Studies - Medical User 2]]
@@ -31,4 +33,3 @@
     * [[General User 12|Final User Studies - General User 12]]
     * [[General Cohort Findings|Final User Studies - General Cohort Findings]]
 
-  * [[Final User Study Findings|Final User Studies - Final User Study Findings]
