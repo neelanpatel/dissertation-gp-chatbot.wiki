@@ -10,7 +10,7 @@
   * [[Studies findings|Naive User Studies Findings]]
   * [[Development Plan|Development Plan]]
  
-* **Final User Studies 
+* **Final User Studies**
  * Pilot 
  * Medical Users 
  * General Users 
