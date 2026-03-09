@@ -11,6 +11,6 @@
   * [[Development Plan|Development Plan]]
  
 * **Final User Studies**
- * Pilot 
+ * [[Pilot|Pilot]
  * Medical Users 
  * General Users 
